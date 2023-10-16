@@ -17,7 +17,26 @@ ssh 用户名@服务器地址
 
 ## 3. 输入密码
 <img src="https://github.com/wukongdaily/HowToUseSSH/assets/143675923/0c63a1d8-da1b-49e0-9f1c-b433ebcd2ce8" width="50%"/>
+<br>
+
 ## 4. 连接成功
+<br>
 <img src="https://github.com/wukongdaily/HowToUseSSH/assets/143675923/d613a1fc-cedf-4c12-8136-e395c95298fe" width="50%"/>
 
 # 常见问题
+### 提示主机密钥发生了变化
+<img src="https://github.com/wukongdaily/HowToUseSSH/assets/143675923/bcb99038-e012-496b-8168-4d794eac5da0" width="50%"/>
+<br>
+
+
+### 解决办法
+
+* 删除上次存储的ssh密钥即可
+
+<img src="https://github.com/wukongdaily/HowToUseSSH/assets/143675923/470ea6c4-98a4-42c5-9654-7277de97c860" width="80%"/>
+
+
+`del /q %userprofile%\.ssh\known_hosts`
+
+
+
